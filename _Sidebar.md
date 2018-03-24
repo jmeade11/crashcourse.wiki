@@ -2,5 +2,5 @@
 #### [Resources](https://github.com/jmeade11/crashcourse/wiki/Resources)
 #### [Tools of the Trade](https://github.com/jmeade11/crashcourse/wiki#tools-of-the-trade)
 - [Sublime Text3](https://github.com/jmeade11/crashcourse/wiki/Sublime)
-- [Emmet](https://github.com/jmeade11/crashcourse/Emmet)
-#### [Games](https://github.com/jmeade11/crashcourse/Games)
+- [Emmet](https://github.com/jmeade11/crashcourse/wiki/Emmet)
+#### [Games](https://github.com/jmeade11/crashcourse/wiki/Games)
