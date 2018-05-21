@@ -41,7 +41,7 @@ These instructions assume that you have a GitHub account and that you have downl
 
 <img src="https://raw.githubusercontent.com/wiki/jmeade11/crashcourse/images/github/desktoprepo.png" alt="The repository is now cloned to GitHub Desktop"><br>
 
-10. Okay, now we need to add our website file.  Open the folder that was created at the location you specified in step 8 when you cloned the repository locally on your machine, and copy (or move) your website files to this new folder.  **Make sure that you have your index.html file directly in the root of this folder** (not in a subfolder) and that all of your images and stylesheets are properly linked to the index.html file.  Once your files are inside the folder, you will see that they will appear in GitHub Desktop in the Changes tab.
+10. Okay, now we need to add our website files.  Open the folder that was created at the location you specified in step 8 when you cloned the repository locally on your machine, and copy (or move) your website files to this new folder.  **Make sure that you have your index.html file directly in the root of this folder** (not in a subfolder) and that all of your images and stylesheets are properly linked to the index.html file.  Once your files are inside the folder, you will see that they will appear in GitHub Desktop in the Changes tab.
 
 <img src="https://raw.githubusercontent.com/wiki/jmeade11/crashcourse/images/github/readytocommit.png" alt="Your files now appear in the changes area of GitHub Desktop as ready to commit"><br>
 
