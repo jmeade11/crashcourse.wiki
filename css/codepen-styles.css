@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:300,400,700,900');
+
+* {
+  margin: 0;
+}
+html {
+  margin: 0 1rem;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  color: gray;
+  background-color: #eee;
+  min-height: 100vh;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.instructions {
+  padding: 1rem 0;
+  border-top: 1px dashed gray;
+}
+.instructions p, .instructions ol {
+  text-align: left;
+  margin: 1rem 0;
+  line-height: 1.4;
+}
+
+.instructions a {
+  color: #ee203b;
+  font-weight: 700;
+  text-decoration: none;
+  background-color: #eee;
+}
+
+.instructions a::after {
+  content: ' \021e8 ';
+}
+
+
+#help {
+  box-sizing: border-box;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 10vh;
+  background-color: rgba(0,0,0,.9);
+  color: white;
+}
+
+#btn-help {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  margin: 2vh;
+  background-color: red;
+  border-radius: 50%;
+  height: 10vh;
+  width: 10vh;
+  color: white;
+  font-weight: 900;
+  font-size: 5vh;
+  box-shadow: -5px -8px 0 rgba(0,0,0,.25) inset, 2px 5px 0 rgba(255,255,255,.25) inset;
+  outline: none;
+  cursor: pointer;
+  border-color: transparent;
+}
+
+.tasks {
+  text-align: left;
+}
+
+#logo {
+  height: 10vh;
+  position: absolute;
+  top: 32vh;
+  left: 65vh;
+}
+
+#lab-logo {
+  height: 30vh;
+}
+
+.exercise {
+  padding: 1rem 0;
+}
