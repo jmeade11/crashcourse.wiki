@@ -73,7 +73,7 @@ Name your new file: **CNAME**.  Make sure it is in all capital letters and has n
 
 ### Step 10
 
-Click the **Commit** button at the bottom of the page. :boom:
+Click the **Commit** button at the bottom of the page. 🎉
 
 <img src="https://raw.githubusercontent.com/wiki/jmeade11/crashcourse/images/github/commitnewfile.png" alt="Add a CNAME record for your domain"><br>
 
