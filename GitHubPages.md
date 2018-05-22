@@ -97,6 +97,6 @@ Back to GitHub in your browser, refresh the browser page to see that your files 
 ***
 
 ### Step 14
-Back in the Settings tab under the GitHub Pages section, the banner will indicate that your page has been published.  Congratulations, you've published your site!  Click the link in the banner to see how your page will appear to site visitors.
+Back in the Settings tab under the GitHub Pages section, the banner will indicate that your page has been published.  Congratulations, you've published your site!  Click the link in the banner to see how your page will appear to site visitors. 🎉 
 
 <img src="https://raw.githubusercontent.com/wiki/jmeade11/crashcourse/images/github/publishsuccess.png" alt="In the Settings tab under GitHub Pages, the banner indicates that your page has been published"><br>
